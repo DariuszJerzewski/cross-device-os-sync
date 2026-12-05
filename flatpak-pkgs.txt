@@ -2,6 +2,7 @@ app.zen_browser.zen
 com.github.wwmm.easyeffects
 com.google.AndroidStudio
 com.heroicgameslauncher.hgl
+com.orcaslicer.OrcaSlicer
 com.spotify.Client
 com.super_productivity.SuperProductivity
 com.valvesoftware.Steam
