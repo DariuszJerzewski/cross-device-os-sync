@@ -7,7 +7,6 @@ com.spotify.Client
 com.super_productivity.SuperProductivity
 com.valvesoftware.Steam
 com.vysp3r.ProtonPlus
-dev.zed.Zed
 io.github.antimicrox.antimicrox
 io.github.Duecki1.CalibRaw
 io.github.hkdb.Aerion
