@@ -21,6 +21,7 @@ net.sourceforge.Hugin
 org.darktable.Darktable
 org.equicord.equibop
 org.fedoraproject.MediaWriter
+org.freecad.FreeCAD
 org.gimp.GIMP
 org.gnu.emacs
 org.kde.elisa
